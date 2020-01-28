@@ -18,3 +18,4 @@ observation from surveys|Requirements
 4.Materials to be used|Materials used for building robot must be of light weight, user friendly and must not have sharp edges. 
 5.Supply of power|Through batteries.
 6.Cost|Machine should be built with minimum budget.
+
