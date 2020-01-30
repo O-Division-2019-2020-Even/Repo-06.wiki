@@ -66,4 +66,14 @@ The estimated cost of existing solution may be Rs4500.
 
 •      https://www.youtube.com/watch?v=kCQY8D4COvA
 
-   
+   ### Design:
+
+#### The digging mechanism's primary purpose is to take the robot from on top of the sand and dig straight down till the top of the frame is covered. Servo motors inside the drills are attached to the metal cylinder part of the drills through a servo horn. A metal cone is also connected to the metal cylinder, so when the servo rotates, the metal cylinder and metal cone rotate as well. On both of these parts are grousers made of thin aluminum sheet metal that are used to slice through the sand as well as transport sand up and away from the robot. The rotation speed and direction are controlled through the microcontroller. The frame is used to keep the drills perpendicular to the ground and provide a robust platform for digging. The robot is capable of transforming from a digging to a transport mode, where it uses its grousers as wheels for strafing from side to side, moving forward and backward, and as a directional drive for turning in place.
+
+![drilling mechanism](https://sites.google.com/site/diggingroboticra2013/_/rsrc/1371772543684/images/digging3.png)
+
+### mechanism
+
+[mechanism file](https://6d6f494c-a-62cb3a1a-s-sites.googlegroups.com/site/diggingroboticra2013/ICRA13.pdf?attachauth=ANoY7cpItL2WrhU1P5NlA_8LsHew0eSsKuVcMFaoNJRijZx8ckxGFMnX-SYASYIoVJeTj9ulqIG6FVlYY2kDw2PxiGvB0UVrGKBf5_tQaUbFtqvCfhc2Yy_oqxDad_GzA79ZDa3DC5n0QGbcWrd08Jn_OHIAF9fnDixibeAfhb3IKQ5e8-jQ0OYdXtdTvFcQL5HNs4M7frGh-SNhfAoT5-1gmwvZoEFmmw%3D%3D&attredirects=0)
+
+
